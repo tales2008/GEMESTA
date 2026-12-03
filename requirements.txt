@@ -1,3 +1,7 @@
 streamlite
 numpy
 scipy
+pandas
+flask
+scikit-learn
+gunicorn
